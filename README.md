@@ -5,7 +5,7 @@
 ### About Me
 - **Education:** University of California, Riverside - Bachelors of Science in Computer Science with Business Applications
 - **Interests:** AI/ML, Food/Cooking, Cars, Games
-- [Portfolio](https://cw04.vercel.app/)
+- [Portfolio](https://chris-woo.dev)
 ---
 
 ### Skills & Tools
@@ -16,6 +16,7 @@
 ---
 
 ### Recent Projects
+- **[Tether](https://github.com/ChrisWoo0443/Tether)** - A fault-tolerant webhook ingestion and job queue engine. Tether accepts events over HTTP, fans them out to subscribed endpoints as HMAC-signed requests, retries failures with exponential backoff, and parks exhausted deliveries in a dead-letter queue. Idempotency keys prevent duplicate events, and a stale-lock reaper recovers in-flight work after a worker crash. Built with FastAPI, PostgreSQL, Redis, and an async Python worker pool, with a React and TypeScript operations dashboard, all runnable through Docker Compose.
 - **[AliasT](https://github.com/ChrisWoo0443/AliasT)** - AliasT is a macOS zsh plugin that brings Warp-style inline ghost-text autocompletion and natural-language-to-command generation to any terminal emulator, powered by a Rust daemon with pluggable AI backends.                    
 - **[MINT - Meeting Intelligence Notes & Transcription](https://github.com/ChrisWoo0443/MINT)** - A macOS Electron desktop app that captures microphone and system audio during meetings, transcribes in real time via Deepgram, and generates structured notes (summaries, decisions, action items) using OpenAI GPT-4o or local Ollama models. Built with React 19, TypeScript, and electron-vite. All data stored locally as Markdown files.
 - **[AIRA - AI Research Assistant](https://github.com/ChrisWoo0443/AIRA)** - AIRA is a full-stack app that turns your documents into a searchable, chat-based research assistant. Upload PDFs and text files, then ask questions in natural language. A FastAPI backend handles ingestion, embeddings, and RAG; a React frontend provides the UI; and Ollama runs the LLM locally.
